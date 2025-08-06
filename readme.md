@@ -1,0 +1,2 @@
+ChatGPT said:
+The memoize function in JavaScript is used to cache the results of expensive function calls so that when the same inputs occur again, the stored result is returned instantly instead of recalculating. It improves performance by avoiding redundant computations.
